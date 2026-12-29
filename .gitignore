@@ -1,0 +1,99 @@
+# Office 临时锁文件（打开文档时自动生成，不应入库）
+~$*
+
+# Python 环境与运行缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.cache/
+
+# 编辑器 / 工具本地状态
+.mimocode/
+**/.vs/
+**/.vscode-diag/
+**/.tmp/
+**/.setup/
+*.user
+*.ipch
+*.suo
+
+# 程序运行时的本地存档
+study_planner_data.json
+
+# 文档与演示稿构建中间产物
+_ppt/
+*.univer
+qa/
+qa_probe/
+_qa_slides/
+probe_*.pptx
+probe.cjs
+**/projects/**/backup/
+**/projects/**/exports/
+**/projects/**/live_preview/
+**/projects/**/validation/
+**/projects/**/svg_final/
+**/projects/**/sources/
+
+# 交付文档、课程要求与报告/PPT（延续精简规则：仅源码、脚本与 Markdown 说明入库）
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+**/项目要求/
+**/原始要求/
+**/deliverables/
+*要求*.html
+
+# 媒体、压缩包与大件二进制产物
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# 本地数据集、模型权重、预测结果与实验生成物
+**/data/
+**/models/
+**/saved_models/
+**/outputs/
+**/figures/
+**/实验结果/
+**/演示音频/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.csv
+
+# 编译与打包构建产物（C++ / PyInstaller）
+**/build/
+**/dist/
+**/x64/
+**/bin/
+**/obj/
+信号与系统/交付/SpectralSubtraction/
+*.exe
+*.dll
+*.pyd
+*.ilk
+*.pdb
+*.obj
+*.log
+*.db
