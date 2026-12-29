@@ -1,0 +1,9 @@
+# 仅运行本地 Web 演示系统（src/app_demo.py）所需的极简依赖清单
+# 说明：无独立显卡的普通电脑（CPU 模式）可直接安装，约 2 分钟完成；模型权重已随包离线内置在 saved_models/ 中。
+torch>=2.2.0
+transformers>=4.45.0
+safetensors>=0.4.5
+scikit-learn>=1.5.0
+joblib>=1.4.0
+jieba>=0.42.1
+numpy>=1.26.0

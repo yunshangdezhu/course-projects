@@ -1,0 +1,14 @@
+# 完整复现全流程（重新训练模型 + 生成 6 张学术图表 + 自动生成 PPT 与 Word 报告 + 运行演示系统）所需全部依赖
+torch>=2.2.0
+transformers>=4.45.0
+safetensors>=0.4.5
+scikit-learn>=1.5.0
+scipy>=1.13.0
+joblib>=1.4.0
+jieba>=0.42.1
+numpy>=1.26.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+Pillow>=10.4.0
+python-docx>=1.1.2
+python-pptx>=1.0.2
